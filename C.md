@@ -1,3 +1,5 @@
+https://github.com/tensorflow/tensorflow/blob/7afd7639396a7110d6d960d7b47ad7786988427a/tensorflow/python/eager/pywrap_tensor.cc
+
 ```python
 // Function `_copy_to_device`.
 static PyObject* EagerTensor_copy_to_device(EagerTensor* self, PyObject* args,
