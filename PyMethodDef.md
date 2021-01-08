@@ -1,4 +1,3 @@
-# PyMethodDef
 https://realpython.com/build-python-c-extension-module/
 https://github.com/tensorflow/tensorflow/blob/7afd7639396a7110d6d960d7b47ad7786988427a/tensorflow/python/eager/pywrap_tensor.cc
 ```python
