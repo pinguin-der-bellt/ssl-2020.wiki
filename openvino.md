@@ -4,3 +4,6 @@ https://docs.openvinotoolkit.org/latest/ie_plugin_api/ie__infer__request__intern
 
 `checkBlob()`
 https://docs.openvinotoolkit.org/latest/ie_plugin_api/classInferenceEngine_1_1InferRequestInternal.html#ad07c0ddee0a0648d264e975ab9a2d672
+
+이 사람은 output blob을
+https://community.intel.com/t5/Intel-Distribution-of-OpenVINO/Problem-with-extraction-of-image-from-the-blob/td-p/1169554
