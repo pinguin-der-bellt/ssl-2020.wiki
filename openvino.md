@@ -11,3 +11,5 @@ Blob::Ptr -> buffer() : deprecated~ => MemoryBlob ^^
 
 openvino quantization
 https://docs.openvinotoolkit.org/2020.2/_docs_BestPractices.html
+
+https://docs.openvinotoolkit.org/latest/openvino_docs_MO_DG_prepare_model_Model_Optimizer_FAQ.html
